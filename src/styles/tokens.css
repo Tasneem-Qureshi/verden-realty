@@ -1,0 +1,63 @@
+:root {
+  /* === Primitive Palette === */
+  --palette-midnight: #0b0f1a;
+  --palette-midnight-elevated: #121829;
+  --palette-midnight-surface: #182035;
+  --palette-slate-900: #0f172a;
+  --palette-slate-700: #334155;
+  --palette-slate-500: #64748b;
+  --palette-slate-400: #94a3b8;
+  --palette-slate-200: #e2e8f0;
+  --palette-cool-bg: #f6f8fc;
+  --palette-white: #ffffff;
+  --palette-blue-600: #2f54eb;
+  --palette-blue-700: #1d3ed8;
+  --palette-blue-50: #eef2ff;
+  --palette-orange-500: #f97316;
+  --palette-emerald-500: #10b981;
+  --palette-emerald-600: #059669;
+  --palette-red-600: #dc2626;
+
+  /* === Semantic Tokens === */
+  --bg-dark: var(--palette-midnight);
+  --bg-dark-card: var(--palette-midnight-elevated);
+  --bg-light: var(--palette-cool-bg);
+  --bg-surface: var(--palette-white);
+  --text-on-dark: var(--palette-white);
+  --text-on-dark-muted: #cbd5e1;
+  --text-on-light: var(--palette-slate-900);
+  --text-on-light-muted: #475569;
+  --accent-primary: var(--palette-blue-600);
+  --accent-primary-hover: var(--palette-blue-700);
+  --accent-primary-soft: var(--palette-blue-50);
+  --accent-spark: var(--palette-orange-500);
+  --accent-trust: var(--palette-emerald-500);
+  --border-light: var(--palette-slate-200);
+  --border-dark: rgba(255, 255, 255, 0.12);
+
+  /* === Typography (Strict 4-Size Fluid Scale) === */
+  --font-display: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, sans-serif;
+
+  --text-display: clamp(2.25rem, 4.2vw, 3.625rem);
+  --text-heading: clamp(1.65rem, 2.9vw, 2.75rem);
+  --text-subhead: clamp(1.0625rem, 1.3vw, 1.3125rem);
+  --text-body: clamp(0.875rem, 0.95vw, 0.985rem);
+
+  /* === Component Tokens === */
+  --radius-card: 24px;
+  --radius-card-lg: 28px;
+  --radius-pill: 999px;
+  --radius-arch: 999px 999px 24px 24px;
+  --shadow-sm: 0 4px 16px rgba(11, 15, 26, 0.05);
+  --shadow-md: 0 14px 36px rgba(11, 15, 26, 0.08);
+  --shadow-lg: 0 24px 60px rgba(11, 15, 26, 0.14);
+  --shadow-blue: 0 14px 30px rgba(47, 84, 235, 0.28);
+
+  --container-max: 1320px;
+  --container-pad: clamp(1rem, 3.5vw, 2.5rem);
+  --section-pad-y: clamp(3.75rem, 7vw, 6.25rem);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --header-height: 76px;
+}
