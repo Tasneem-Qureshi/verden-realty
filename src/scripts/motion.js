@@ -121,7 +121,7 @@ export function initMotion() {
           delay: (i % 4) * 0.06,
           ease: 'power3.out',
           clearProps: 'transform',
-          scrollTrigger: { trigger: card, start: 'top 88%', once: true },
+          scrollTrigger: { trigger: card.closest('.swipe-rail') || card, start: 'top 88%', once: true },
         }
       );
     });
@@ -160,7 +160,29 @@ export function initMotion() {
     });
   });
 
-  // Desktop-only pointer enhancements (3D Bento tilt, Magnetic buttons, Soft cursor)
+  mm.add('(max-width: 1023px) and (prefers-reduced-motion: no-preference)', () => {
+    const stackCards = gsap.utils.toArray('#testimonials-grid .testimonial-card');
+    stackCards.forEach((card, i) => {
+      const nextCard = stackCards[i + 1];
+      if (!nextCard) return;
+      gsap.fromTo(
+        card,
+        { scale: 1 },
+        {
+          scale: 0.94,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: nextCard,
+            start: 'top 85%',
+            end: 'top 25%',
+            scrub: true,
+          },
+        }
+      );
+    });
+  });
+
+  // Desktop-only pointer enhancements (3D Bento tilt, Magnetic buttons)
   if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
     document.querySelectorAll('.tilt-card').forEach((card) => {
       card.addEventListener('mousemove', (e) => {
@@ -197,27 +219,6 @@ export function initMotion() {
         setTimeout(() => ripple.remove(), 600);
       });
     });
-
-    const cursor = document.getElementById('soft-cursor');
-    if (cursor) {
-      cursor.classList.add('is-enabled');
-      window.addEventListener('mousemove', (e) => {
-        cursor.style.left = `${e.clientX}px`;
-        cursor.style.top = `${e.clientY}px`;
-        const dragTarget = e.target.closest('.cursor-drag');
-        const playTarget = e.target.closest('.cursor-play');
-        if (dragTarget) {
-          cursor.classList.add('is-active');
-          cursor.textContent = 'Drag';
-        } else if (playTarget) {
-          cursor.classList.add('is-active');
-          cursor.textContent = 'Play';
-        } else {
-          cursor.classList.remove('is-active');
-          cursor.textContent = '';
-        }
-      });
-    }
   }
 
   // Refresh ScrollTrigger after fonts & images settle

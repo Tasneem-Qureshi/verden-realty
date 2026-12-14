@@ -48,6 +48,12 @@ export function renderApp() {
               <span>${brand.phone}</span>
             </a>
             ${ctaButton(brand.ctaLabel, 'nav-cta-desktop')}
+            <a href="${brand.phoneHref}" class="nav-icon-btn nav-icon-btn--call" aria-label="Call ${brand.fullName}" title="Call ${brand.phone}">
+              ${icons.phone}
+            </a>
+            <button type="button" class="nav-icon-btn nav-icon-btn--quote" data-open-quote aria-label="${brand.ctaLabel}" title="${brand.ctaLabel}">
+              ${icons.quote}
+            </button>
             <button type="button" class="mobile-menu-btn" id="mobile-menu-open" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
               ${icons.menu}
             </button>
@@ -73,7 +79,8 @@ export function renderApp() {
       <nav class="mobile-drawer-links" aria-label="Mobile links">
         ${navLinks.map((l) => `<a href="${l.href}" class="mobile-nav-link">${l.label}</a>`).join('')}
       </nav>
-      <div>
+      <div class="mobile-drawer-actions">
+        <button type="button" class="btn-secondary" style="width:100%" data-open-quote data-quote-context="Client Deal Portal Access">Track / Login</button>
         ${ctaButton(brand.ctaLabel, '', 'style="width:100%"')}
       </div>
     </div>
@@ -131,7 +138,7 @@ export function renderApp() {
             </div>
           </div>
 
-          <!-- Right Arch Visual + Media Switch -->
+          <!-- Right Arch Visual -->
           <div class="hero-visual-col hero-reveal">
             <div class="hero-arch-wrap arch-frame" id="hero-arch-wrap">
               <div class="hero-arch-slides">
@@ -156,28 +163,6 @@ export function renderApp() {
               <div class="hero-floating-stat">
                 <span class="hero-floating-val">${hero.statCard.value}</span>
                 <span>${hero.statCard.label}</span>
-              </div>
-            </div>
-
-            <div class="hero-media-switch" role="region" aria-label="Property showcase switcher">
-              <div class="media-switch-caption">
-                <span class="media-switch-title" id="media-switch-title">${hero.slides[0].title}</span>
-                <span class="media-switch-tag" id="media-switch-tag">${hero.slides[0].tag}</span>
-              </div>
-              <div class="media-switch-buttons">
-                ${hero.slides
-                  .map(
-                    (slide, idx) => `
-                  <button
-                    type="button"
-                    class="media-switch-btn"
-                    data-media-idx="${idx}"
-                    aria-pressed="${idx === 0 ? 'true' : 'false'}"
-                    aria-label="Show property background ${idx + 1}: ${slide.title}"
-                  >${slide.label}</button>
-                `
-                  )
-                  .join('')}
               </div>
             </div>
           </div>
@@ -232,14 +217,10 @@ export function renderApp() {
                   )
                   .join('')}
               </div>
-              <div class="carousel-nav-group">
-                <button type="button" class="circle-arrow-btn" id="prop-prev" aria-label="Previous property">${icons.chevronLeft}</button>
-                <button type="button" class="circle-arrow-btn" id="prop-next" aria-label="Next property">${icons.chevronRight}</button>
-              </div>
             </div>
           </div>
 
-          <div class="properties-grid" id="properties-grid">
+          <div class="properties-grid swipe-rail" id="properties-grid">
             ${featuredProperties.items
               .map(
                 (item) => `
@@ -269,6 +250,7 @@ export function renderApp() {
               )
               .join('')}
           </div>
+          <div class="swipe-indicator" data-swipe-indicator="properties-grid" aria-hidden="true"></div>
         </div>
       </section>
 
@@ -331,7 +313,7 @@ export function renderApp() {
             </div>
           </div>
 
-          <div class="services-grid">
+          <div class="services-grid swipe-rail swipe-rail--mobile-only" id="services-grid">
             ${services.cards
               .map(
                 (svc) => `
@@ -361,6 +343,7 @@ export function renderApp() {
               </div>
             </article>
           </div>
+          <div class="swipe-indicator swipe-indicator--mobile-only" data-swipe-indicator="services-grid" aria-hidden="true"></div>
         </div>
       </section>
 
@@ -495,10 +478,6 @@ export function renderApp() {
             </div>
             <div class="testimonials-top-row">
               <span class="trustpilot-pill">${testimonials.ratingBadge}</span>
-              <div class="carousel-nav-group">
-                <button type="button" class="circle-arrow-btn" id="testi-prev" aria-label="Previous testimonial">${icons.chevronLeft}</button>
-                <button type="button" class="circle-arrow-btn" id="testi-next" aria-label="Next testimonial">${icons.chevronRight}</button>
-              </div>
             </div>
           </div>
 
@@ -541,11 +520,11 @@ export function renderApp() {
             ${ctaButton(brand.ctaLabel)}
           </div>
 
-          <div class="walkthrough-grid">
+          <div class="walkthrough-grid swipe-rail" id="walkthrough-grid">
             ${walkthroughs.items
               .map(
                 (w) => `
-              <button type="button" class="walkthrough-tile cursor-play" data-open-video="${w.title} (${w.duration})">
+              <button type="button" class="walkthrough-tile" data-open-video="${w.title} (${w.duration})">
                 <img src="${w.image}" alt="${w.alt}" width="450" height="700" loading="lazy" />
                 <div class="walkthrough-overlay">
                   <span>${w.duration}</span>
@@ -557,6 +536,7 @@ export function renderApp() {
               )
               .join('')}
           </div>
+          <div class="swipe-indicator" data-swipe-indicator="walkthrough-grid" aria-hidden="true"></div>
         </div>
       </section>
 
@@ -786,14 +766,9 @@ export function renderApp() {
     <div class="proof-toast" id="proof-toast" role="status" aria-live="polite">
       <span class="proof-dot" aria-hidden="true"></span>
       <span id="proof-toast-text">12 teams requested a property quote today</span>
+      <button type="button" class="proof-toast-close" id="proof-toast-close" aria-label="Dismiss notification">${icons.close}</button>
     </div>
 
-    <div class="mobile-sticky-cta" id="mobile-sticky-cta">
-      <a href="${brand.phoneHref}" class="btn-secondary">Call</a>
-      ${ctaButton(brand.ctaLabel, '', 'style="width:100%"')}
-    </div>
-
-    <div class="soft-cursor" id="soft-cursor" aria-hidden="true"></div>
     <canvas class="confetti-canvas" id="confetti-canvas" aria-hidden="true"></canvas>
   `;
 }
