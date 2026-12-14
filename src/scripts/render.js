@@ -729,7 +729,7 @@ export function renderApp() {
     <div class="modal-backdrop" id="quick-view-modal" role="dialog" aria-modal="true" aria-labelledby="qv-title" aria-hidden="true">
       <div class="modal-card">
         <button type="button" class="modal-close-btn" data-close-modal="quick-view-modal" aria-label="Close property preview">${icons.close}</button>
-        <img id="qv-img" class="quick-view-img" src="/images/prop-1.jpg" alt="" width="640" height="400" />
+        <img id="qv-img" class="quick-view-img" src="images/prop-1.jpg" alt="" width="640" height="400" />
         <span class="property-price" id="qv-price"></span>
         <h2 id="qv-title"></h2>
         <p id="qv-location"></p>
@@ -747,7 +747,7 @@ export function renderApp() {
         <h2 id="video-modal-title">Client &amp; Property Briefing</h2>
         <p id="video-modal-caption"></p>
         <div class="arch-frame" style="aspect-ratio:16/9; border-radius:18px;">
-          <img src="/images/about-team.jpg" alt="Verden advisor briefing preview" width="800" height="450" />
+          <img src="images/about-team.jpg" alt="Verden advisor briefing preview" width="800" height="450" />
         </div>
         ${ctaButton(brand.ctaLabel)}
       </div>

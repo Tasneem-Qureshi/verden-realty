@@ -35,7 +35,7 @@ export const siteConfig = {
         label: '01',
         title: 'Riverfront Tower Suite',
         tag: 'Chicago · Class-A Mixed-Use',
-        image: '/images/hero-1.jpg',
+        image: 'images/hero-1.jpg',
         alt: 'Modern glass commercial and residential landmark tower illuminated at twilight',
         objectPosition: 'center 35%',
       },
@@ -44,7 +44,7 @@ export const siteConfig = {
         label: '02',
         title: 'Harborview Residences',
         tag: 'Miami · Waterfront Living',
-        image: '/images/hero-2.jpg',
+        image: 'images/hero-2.jpg',
         alt: 'Contemporary waterfront mixed-use residential buildings and corporate plaza at sunrise',
         objectPosition: 'center 45%',
       },
@@ -53,7 +53,7 @@ export const siteConfig = {
         label: '03',
         title: 'Oakridge Glass Villa',
         tag: 'Austin · Private Estate',
-        image: '/images/hero-3.jpg',
+        image: 'images/hero-3.jpg',
         alt: 'Minimalist luxury residence with dark slate, timber, and floor-to-ceiling glass at dusk',
         objectPosition: 'center center',
       },
@@ -66,10 +66,10 @@ export const siteConfig = {
       rating: '4.9',
       text: 'Trusted by 4,800+ buyers & corporate tenants',
       avatars: [
-        { src: '/images/avatar-1.jpg', alt: 'Client Marcus Vance' },
-        { src: '/images/avatar-2.jpg', alt: 'Client Elena Rostova' },
-        { src: '/images/avatar-3.jpg', alt: 'Client David Chen' },
-        { src: '/images/avatar-4.jpg', alt: 'Client Claire Bennett' },
+        { src: 'images/avatar-1.jpg', alt: 'Client Marcus Vance' },
+        { src: 'images/avatar-2.jpg', alt: 'Client Elena Rostova' },
+        { src: 'images/avatar-3.jpg', alt: 'Client David Chen' },
+        { src: 'images/avatar-4.jpg', alt: 'Client Claire Bennett' },
       ],
     },
     counters: [
@@ -116,7 +116,7 @@ export const siteConfig = {
         location: '410 N Michigan Ave, Chicago, IL',
         bedsOrSqft: '18,400 sq ft',
         bathsOrParking: '24 Parking',
-        image: '/images/prop-1.jpg',
+        image: 'images/prop-1.jpg',
         alt: 'Class-A downtown commercial office building with sunlit glass atrium',
         highlights: [
           'LEED Gold certified glass curtain wall',
@@ -134,7 +134,7 @@ export const siteConfig = {
         location: '1820 Westlake Hills, Austin, TX',
         bedsOrSqft: '5 Beds · 4,900 sq ft',
         bathsOrParking: '4.5 Baths',
-        image: '/images/prop-2.jpg',
+        image: 'images/prop-2.jpg',
         alt: 'Contemporary private luxury villa with infinity terrace at sunset',
         highlights: [
           'Heated infinity-edge lap terrace overlooking canyon',
@@ -152,7 +152,7 @@ export const siteConfig = {
         location: '742 Fulton Market, Chicago, IL',
         bedsOrSqft: '14,200 sq ft',
         bathsOrParking: '100% Leased',
-        image: '/images/prop-3.jpg',
+        image: 'images/prop-3.jpg',
         alt: 'Modern mixed-use urban retail pavilion and residential lofts in daylight',
         highlights: [
           'Ground-floor flagship retail on high-footfall corner',
@@ -170,7 +170,7 @@ export const siteConfig = {
         location: '900 Biscayne Bay, Miami, FL',
         bedsOrSqft: '4 Beds · 3,650 sq ft',
         bathsOrParking: '4 Baths',
-        image: '/images/prop-4.jpg',
+        image: 'images/prop-4.jpg',
         alt: 'Executive penthouse interior with floor-to-ceiling skyline glass views',
         highlights: [
           '270-degree unobstructed bay and skyline views',
@@ -188,7 +188,7 @@ export const siteConfig = {
         location: '2200 Innovation Way, Dallas, TX',
         bedsOrSqft: '32,000 sq ft',
         bathsOrParking: '6 Dock Bays',
-        image: '/images/prop-5.jpg',
+        image: 'images/prop-5.jpg',
         alt: 'Modern commercial logistics and tech campus with concrete and glass facade',
         highlights: [
           '10-year NNN credit tenant lease with 3% annual escalations',
@@ -203,7 +203,7 @@ export const siteConfig = {
     heading: 'Powering Smarter Acquisitions & Sales',
     subhead:
       'Every commercial mandate and private home search is backed by institutional underwriting, verified comps, and dedicated deal closers.',
-    teamImage: '/images/about-team.jpg',
+    teamImage: 'images/about-team.jpg',
     teamAlt: 'Verden real estate advisory and architecture team reviewing floor plans in a bright glass office',
     mission: {
       title: 'Our Mission',
@@ -221,7 +221,7 @@ export const siteConfig = {
       stat: '24/7',
       title: 'Dedicated deal desk',
       text: 'Direct senior advisor access from valuation to closing table.',
-      image: '/images/faq-advisor.jpg',
+      image: 'images/faq-advisor.jpg',
       alt: 'Senior Verden real estate advisor',
     },
   },
@@ -291,7 +291,7 @@ export const siteConfig = {
     heading: 'Value We Give To You',
     subhead:
       'We always lead with verified numbers, clear fee structures, and proactive risk checks before you sign.',
-    image: '/images/why-us-arch.jpg',
+    image: 'images/why-us-arch.jpg',
     alt: 'Modern dark-clad architectural building with warm glowing vertical windows at twilight',
     accordions: [
       {
@@ -327,28 +327,28 @@ export const siteConfig = {
         num: '01',
         title: 'Fulton Market HQ Relocation',
         metric: '$1.4M lease savings over 7 yrs',
-        image: '/images/prop-1.jpg',
+        image: 'images/prop-1.jpg',
         alt: 'Fulton Market corporate headquarters building',
       },
       {
         num: '02',
         title: 'Westlake Private Estate Acquisition',
         metric: 'Closed $140K below appraisal',
-        image: '/images/prop-2.jpg',
+        image: 'images/prop-2.jpg',
         alt: 'Westlake luxury residential estate',
       },
       {
         num: '03',
         title: 'Mercer Mixed-Use Portfolio Exit',
         metric: '6.8% cap · Sold in 29 days',
-        image: '/images/prop-3.jpg',
+        image: 'images/prop-3.jpg',
         alt: 'Mercer mixed-use retail and loft building',
       },
       {
         num: '04',
         title: 'Dallas NNN Logistics Campus',
         metric: '$5.4M all-cash institutional close',
-        image: '/images/prop-5.jpg',
+        image: 'images/prop-5.jpg',
         alt: 'Dallas commercial logistics campus',
       },
     ],
@@ -364,7 +364,7 @@ export const siteConfig = {
         role: 'VP of Operations, Northstar Logistics',
         quote:
           'Verden sourced an off-market 32,000 sq ft facility and negotiated tenant improvements that saved us $310K in year one.',
-        image: '/images/avatar-1.jpg',
+        image: 'images/avatar-1.jpg',
         alt: 'Marcus Vance headshot',
         videoNote: '2:14 Client Case Walkthrough',
       },
@@ -373,7 +373,7 @@ export const siteConfig = {
         role: 'Portfolio Director, Meridian Capital',
         quote:
           'Their 15-minute quote desk and comp packet are unmatched. We closed two mixed-use buildings ahead of our Q4 deadline.',
-        image: '/images/avatar-2.jpg',
+        image: 'images/avatar-2.jpg',
         alt: 'Elena Rostova headshot',
         videoNote: '1:48 Portfolio Story',
       },
@@ -382,7 +382,7 @@ export const siteConfig = {
         role: 'Principal Developer, Apex Urban',
         quote:
           'Zero fluff and real underwriting. Every zoning and CAM detail was flagged before we even submitted our letter of intent.',
-        image: '/images/avatar-3.jpg',
+        image: 'images/avatar-3.jpg',
         alt: 'David Chen headshot',
         videoNote: '1:55 Developer Review',
       },
@@ -391,7 +391,7 @@ export const siteConfig = {
         role: 'Managing Partner, Bennett & Co.',
         quote:
           'Buying our family residence felt effortless. Our advisor coordinated inspectors, lenders, and closing in under 21 days.',
-        image: '/images/avatar-4.jpg',
+        image: 'images/avatar-4.jpg',
         alt: 'Claire Bennett headshot',
         videoNote: '1:30 Homebuyer Story',
       },
@@ -406,28 +406,28 @@ export const siteConfig = {
         id: 'walk-1',
         title: 'Inside the $4.25M Michigan Atrium',
         duration: '0:48',
-        image: '/images/prop-1.jpg',
+        image: 'images/prop-1.jpg',
         alt: 'Michigan Atrium architectural walkthrough',
       },
       {
         id: 'walk-2',
         title: 'Sunset Tour: Solstice Ridge Villa',
         duration: '0:55',
-        image: '/images/prop-2.jpg',
+        image: 'images/prop-2.jpg',
         alt: 'Solstice Ridge Villa sunset walkthrough',
       },
       {
         id: 'walk-3',
         title: 'How We Spot Hidden CAM Escalations',
         duration: '1:10',
-        image: '/images/why-us-arch.jpg',
+        image: 'images/why-us-arch.jpg',
         alt: 'Commercial lease audit walkthrough',
       },
       {
         id: 'walk-4',
         title: 'Astor Penthouse Skyline Views',
         duration: '0:42',
-        image: '/images/prop-4.jpg',
+        image: 'images/prop-4.jpg',
         alt: 'Astor Penthouse interior tour',
       },
     ],
@@ -437,7 +437,7 @@ export const siteConfig = {
     heading: 'Easy to Contact Us',
     subhead:
       'Need a commercial space quote, residential comp check, or portfolio valuation? Pick the channel that fits your schedule.',
-    image: '/images/contact-arch.jpg',
+    image: 'images/contact-arch.jpg',
     alt: 'Serene architectural courtyard and contemporary building at dusk',
     channels: [
       {
@@ -479,7 +479,7 @@ export const siteConfig = {
   faq: {
     heading: 'Frequently Asked Questions',
     subhead: 'Clear answers on timelines, advisory fees, off-market access, and underwriting.',
-    advisorImage: '/images/faq-advisor.jpg',
+    advisorImage: 'images/faq-advisor.jpg',
     advisorAlt: 'Senior Verden real estate advisor in a modern office lounge',
     items: [
       {
